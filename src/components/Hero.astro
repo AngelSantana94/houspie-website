@@ -1,0 +1,93 @@
+---
+import { Image } from 'astro:assets';
+import heroImg from '../assets/hero.png';
+import { useTranslations } from '../i18n';
+import type { Locale } from '../i18n/config';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { t, get } = useTranslations(locale);
+const words = get<string[]>('hero.words');
+const trust = get<string[]>('hero.trust');
+---
+<section id="top" class="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-6 pb-16 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-12">
+  <div>
+    <p class="mb-5 inline-block rounded-selector bg-base-200 px-3 py-1.5 font-mono text-sm tracking-wide">{t('hero.kicker')}</p>
+
+    <h1 class="text-[2rem] leading-[1.1] font-extrabold tracking-tight min-[420px]:text-4xl sm:text-5xl">
+      <span class="flex flex-wrap items-start gap-x-3">
+        <span>{t('hero.titleAccent')}</span>
+        <span class="rot overflow-hidden pb-1.5 text-secondary">
+          {words.map((w, i) => (
+            <span class="rot-word" style={`--i:${i}`} aria-hidden={i > 0 ? 'true' : undefined}>{w}</span>
+          ))}
+        </span>
+      </span>
+      <span class="mt-1 block">{t('hero.title')}</span>
+    </h1>
+
+    <p class="mt-5 max-w-xl text-xl leading-relaxed opacity-85">{t('hero.text')}</p>
+
+    <div class="mt-8 flex flex-wrap gap-4">
+      <a href="#contact" class="btn btn-primary btn-lg">{t('hero.ctaPrimary')}</a>
+      <a href="#tarieven" class="btn btn-outline btn-lg">{t('hero.ctaSecondary')}</a>
+    </div>
+
+    <ul class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
+      {trust.map((item) => <li class="flex items-center gap-1.5"><span class="text-accent" aria-hidden="true">✓</span>{item}</li>)}
+    </ul>
+  </div>
+
+  <div class="relative isolate">
+    <div class="absolute inset-x-8 inset-y-12 -z-10 rounded-full bg-secondary/15 blur-3xl" aria-hidden="true"></div>
+    <Image
+      src={heroImg}
+      alt={t('hero.imageAlt')}
+      widths={[600, 900, 1200]}
+      sizes="(min-width: 1024px) 45vw, 100vw"
+      loading="eager"
+      fetchpriority="high"
+      class="hero-fade h-auto w-full"
+    />
+  </div>
+</section>
+
+<style>
+  /* Palabra que rota: las 3 apiladas en la misma celda, el ancho lo marca la más larga */
+  .rot { display: grid; }
+  .rot-word {
+    grid-area: 1 / 1;
+    justify-self: start; /* cada palabra mide lo suyo, no el ancho de la más larga */
+    opacity: 0;
+    animation: rot-word 7.5s infinite;
+    animation-delay: calc(var(--i) * 2.5s - 0.5s);
+    /* subrayado tipo rotulador, a la medida de cada palabra */
+    background-image: linear-gradient(
+      transparent 68%,
+      color-mix(in oklab, var(--color-secondary) 25%, transparent) 68%
+    );
+  }
+  @keyframes rot-word {
+    0%   { opacity: 0; transform: translateY(45%); }
+    5%   { opacity: 1; transform: translateY(0); }
+    28%  { opacity: 1; transform: translateY(0); }
+    33%  { opacity: 0; transform: translateY(-45%); }
+    100% { opacity: 0; transform: translateY(-45%); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .rot-word { animation: none; }
+    .rot-word:first-child { opacity: 1; }
+  }
+
+  /* Bordes difuminados: la foto se funde con el fondo de la página */
+  :global(.hero-fade) {
+    -webkit-mask-image:
+      linear-gradient(to right, transparent, #000 6%, #000 94%, transparent),
+      linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image:
+      linear-gradient(to right, transparent, #000 6%, #000 94%, transparent),
+      linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
+    mask-composite: intersect;
+  }
+</style>

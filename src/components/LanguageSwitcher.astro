@@ -1,0 +1,26 @@
+---
+import { locales, localeMeta, localePath, type Locale } from '../i18n/config';
+import { useTranslations } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
+const rest = Astro.url.pathname.replace(new RegExp(`^/(${locales.join('|')})(?=/|$)`), '').replace(/^\//, '');
+---
+{locales.length > 1 && (
+  <details class="dropdown dropdown-end" data-lang-menu>
+    <summary class="btn btn-ghost btn-sm gap-1.5 rounded-xl font-mono" aria-label={t('a11y.language')}>
+      <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9S14.5 18.300 12 21c-2.500-2.700-3.800-5.700-3.800-9S9.500 5.700 12 3z" /></svg>
+      {localeMeta[locale].label}
+    </summary>
+    <ul class="menu dropdown-content z-30 mt-4 w-44 rounded-2xl border border-base-300 bg-white p-2 shadow-xl">
+      {locales.map((l) => (
+        <li>
+          <a class="rounded-xl" href={localePath(l, rest)} hreflang={localeMeta[l].lang} lang={localeMeta[l].lang} aria-current={l === locale ? 'true' : undefined} class:list={[l === locale && 'menu-active']}>
+            <span class="font-mono text-xs opacity-70">{localeMeta[l].label}</span> {localeMeta[l].name}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </details>
+)}

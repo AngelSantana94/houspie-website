@@ -1,0 +1,22 @@
+---
+import Icon from './Icon.astro';
+import { useTranslations } from '../i18n';
+import type { Locale } from '../i18n/config';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { t, get } = useTranslations(locale);
+const items = get<{ title: string; text: string }[]>('why.items');
+const icons = ['eye', 'tag', 'shield-check'];
+---
+<section class="mx-auto max-w-6xl px-4 pb-20" aria-labelledby="why-title">
+  <h2 id="why-title" class="sr-only">{t('why.title')}</h2>
+  <ul class="grid gap-8 border-y border-base-300 py-10 md:grid-cols-3">
+    {items.map((item, i) => (
+      <li class="flex gap-4">
+        <Icon name={icons[i]} size="sm" />
+        <div><h3 class="font-bold">{item.title}</h3><p class="mt-1 text-sm opacity-80">{item.text}</p></div>
+      </li>
+    ))}
+  </ul>
+</section>

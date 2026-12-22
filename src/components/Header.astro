@@ -1,0 +1,87 @@
+---
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import { logo } from '../data/brand';
+import { whatsappPath, whatsappUrl } from '../data/contact';
+import { useTranslations } from '../i18n';
+import { localePath, type Locale } from '../i18n/config';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
+// "Contacto" ya no es un enlace: es un submenú con WhatsApp y formulario.
+const nav = [
+  { key: 'services', href: '#diensten' },
+  { key: 'solutions', href: '#oplossingen' },
+  { key: 'work', href: '#werk' },
+  { key: 'pricing', href: '#tarieven' },
+];
+const wa = whatsappUrl(t('whatsapp.message'));
+const formHref = localePath(locale, '#contact');
+---
+<!-- Header fijo: barra blanca flotante, bordes redondeados y sombra suave -->
+<header class="sticky top-0 z-40 px-3 pt-3 sm:px-4">
+  <div class="navbar mx-auto min-h-0 max-w-6xl gap-1 rounded-2xl bg-white px-3 py-2 shadow-[0_10px_30px_-10px_rgb(31_42_55/0.28),0_2px_6px_-2px_rgb(31_42_55/0.08)] ring-1 ring-black/5 sm:px-4">
+    <div class="flex-1">
+      <a href={localePath(locale)} aria-label="Houspie" class="inline-flex rounded-lg">
+        <img src={logo.src} width={logo.width} height={logo.height} alt="Houspie" class="h-9 w-auto sm:h-10" />
+      </a>
+    </div>
+    <nav class="hidden items-center gap-1 lg:flex" aria-label={t('a11y.mainNav')}>
+      {nav.map((item) => <a class="btn btn-ghost rounded-xl font-medium" href={localePath(locale, item.href)}>{t(`nav.${item.key}`)}</a>)}
+
+      <!-- Contacto: submenú -->
+      <details class="dropdown" data-menu>
+        <summary class="btn btn-ghost rounded-xl font-medium">
+          {t('nav.contact')}
+          <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+        </summary>
+        <ul class="menu dropdown-content z-20 mt-3 w-52 rounded-2xl border border-base-300 bg-white p-2 shadow-xl">
+          <li>
+            <a class="rounded-xl" href={wa} target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" class="size-5 text-[#25D366]" fill="currentColor" aria-hidden="true"><path d={whatsappPath} /></svg>
+              {t('nav.whatsapp')}
+            </a>
+          </li>
+          <li>
+            <a class="rounded-xl" href={formHref}>
+              <svg viewBox="0 0 24 24" class="size-5 text-secondary" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg>
+              {t('nav.form')}
+            </a>
+          </li>
+        </ul>
+      </details>
+    </nav>
+    <LanguageSwitcher locale={locale} />
+    <a class="btn btn-primary ml-2 hidden rounded-xl lg:inline-flex" href={formHref}>{t('nav.cta')}</a>
+
+    <!-- Menú móvil -->
+    <details class="dropdown dropdown-end lg:hidden" data-menu>
+      <summary class="btn btn-ghost btn-square rounded-xl" aria-label={t('a11y.menu')}>
+        <svg viewBox="0 0 24 24" class="size-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </summary>
+      <ul class="menu dropdown-content z-20 mt-4 w-56 rounded-2xl border border-base-300 bg-white p-2 shadow-xl">
+        {nav.map((item) => <li><a class="rounded-xl" href={localePath(locale, item.href)}>{t(`nav.${item.key}`)}</a></li>)}
+        <li>
+          <details open>
+            <summary class="rounded-xl">{t('nav.contact')}</summary>
+            <ul>
+              <li><a class="rounded-xl" href={wa} target="_blank" rel="noopener">{t('nav.whatsapp')}</a></li>
+              <li><a class="rounded-xl" href={formHref}>{t('nav.form')}</a></li>
+            </ul>
+          </details>
+        </li>
+        <li class="mt-1"><a class="btn btn-primary btn-sm rounded-xl text-primary-content" href={formHref}>{t('nav.cta')}</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+
+<script>
+  const menus = document.querySelectorAll<HTMLDetailsElement>('[data-menu], [data-lang-menu]');
+  const closeAll = () => menus.forEach((m) => (m.open = false));
+  document.addEventListener('click', (e) => menus.forEach((m) => { if (m.open && !m.contains(e.target as Node)) m.open = false; }));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeAll(); });
+  document.querySelectorAll<HTMLAnchorElement>('[data-menu] a').forEach((a) => a.addEventListener('click', closeAll));
+  // Al cambiar de idioma se conserva la sección en la que estabas (#tarieven, etc.)
+  document.querySelectorAll<HTMLAnchorElement>('[data-lang-menu] a').forEach((a) => a.addEventListener('click', () => { a.href += location.hash; }));
+</script>

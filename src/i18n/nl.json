@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "title": "Houspie | Websites & boekingssystemen",
+    "description": "Snelle websites op maat, Shopify-webshops en boekingskalenders voor verhuurders in West-Vlaanderen. Vraag je gratis demo."
+  },
+  "a11y": {
+    "mainNav": "Hoofdmenu",
+    "language": "Taal kiezen",
+    "menu": "Menu",
+    "footerNav": "Navigatie"
+  },
+  "nav": {
+    "services": "Diensten",
+    "rental": "Verhuur",
+    "work": "Werk",
+    "pricing": "Tarieven",
+    "contact": "Contact",
+    "cta": "Gratis demo",
+    "solutions": "Oplossingen",
+    "whatsapp": "WhatsApp",
+    "form": "Formulier"
+  },
+  "hero": {
+    "kicker": "WEBSITES // SHOPIFY // SOFTWARE",
+    "titleAccent": "Meer",
+    "words": ["zichtbaarheid", "vertrouwen", "klanten"],
+    "title": "voor je zaak.",
+    "text": "Je klanten zoeken je op Google voordat ze bellen. Vinden ze je niet, of oogt je site gedateerd, dan gaan ze naar een ander. Wij bouwen professionele websites die je zichtbaar maken, vertrouwen wekken en bezoekers omzetten in klanten.",
+    "ctaPrimary": "Vraag je vrijblijvende demo",
+    "ctaSecondary": "Bekijk de pakketten",
+    "trust": [
+      "Gratis demo van je site",
+      "Vaste prijs, geen verrassingen",
+      "Geen betalingsverplichting"
+    ],
+    "imageAlt": "Voorbeeld van een professionele Houspie-website op laptop en telefoon"
+  },
+  "calendar": {
+    "label": "Voorbeeld van de boekingskalender met reservaties van Airbnb, Booking.com en rechtstreekse boekingen",
+    "example": "Voorbeeld",
+    "week": "Week",
+    "month": "Maand",
+    "nights": "{count} nachten",
+    "sources": {
+      "airbnb": "Airbnb",
+      "booking": "Booking.com",
+      "direct": "Rechtstreeks"
+    }
+  },
+  "services": {
+    "more": "Meer info",
+    "from": "Vanaf {price}",
+    "featured": "Hoofdproduct",
+    "groups": {
+      "presence": "JE DIGITALE AANWEZIGHEID",
+      "expand": "Bekijk geavanceerde oplossingen",
+      "collapse": "Verbergen",
+      "advanced": "OM TE GROEIEN EN TE AUTOMATISEREN",
+      "advancedText": "Draait je website? Dan helpen we je tijd te winnen en je zaak beter te beheren."
+    },
+    "items": {
+      "website": {
+        "title": "Webdesign",
+        "text": "Wij maken professionele, snelle websites op maat van je zaak: ze wekken vertrouwen, versterken je online aanwezigheid en brengen je nieuwe klanten op."
+      },
+      "domain": {
+        "title": "Domeinnaam en hosting",
+        "text": "Alles wat je nodig hebt om online te staan. Wij regelen je domeinnaam, hosting en technische configuratie, zodat je site altijd bereikbaar is."
+      },
+      "seo": {
+        "title": "SEO en vindbaarheid",
+        "text": "Wij zorgen dat zoekmachines je inhoud begrijpen en potentiële klanten je kunnen vinden. We optimaliseren de technische kant en de SEO-basis."
+      },
+      "shop": {
+        "title": "Webshops",
+        "text": "Verkoop je producten online met een professionele webshop. Wij stellen je catalogus, betalingen en verzending in, zodat je je verkoop makkelijk beheert."
+      },
+      "maintenance": {
+        "title": "Websiteonderhoud",
+        "text": "Wij houden je site up-to-date, veilig en werkend. Elke maand voeren we tests uit om fouten op te sporen en lossen we ze op als er iets opduikt. Jij focust op je zaak, wij op het technische."
+      },
+      "booking": {
+        "title": "Boekingen en beheer",
+        "text": "Breng je boekingen, klanten en beschikbaarheid samen op één plek. Wij koppelen je tools om handwerk te verminderen en het dagelijkse beheer te vereenvoudigen."
+      },
+      "automation": {
+        "title": "Automatisering en AI",
+        "text": "Wij automatiseren herhaalde taken en voegen artificiële intelligentie toe om vragen te beantwoorden, aanvragen af te handelen en tijd te besparen."
+      },
+      "software": {
+        "title": "Software op maat",
+        "text": "Wij ontwikkelen toepassingen en systemen op maat die passen bij de manier waarop jouw bedrijf werkt. Technologie ontworpen voor concrete noden."
+      }
+    }
+  },
+  "why": {
+    "title": "Waarom Houspie",
+    "items": [
+      {
+        "title": "Eerst zien, dan beslissen",
+        "text": "Met een gratis demo laten we zien hoe je site eruit zou zien voor je iets betaalt."
+      },
+      {
+        "title": "Vaste prijzen",
+        "text": "Je weet vooraf wat het kost. Geen plugins of licenties die ongemerkt verlengen."
+      },
+      {
+        "title": "Geen betalingsverplichting",
+        "text": "Overtuigt de demo je niet? Geen probleem: je betaalt niets en zit nergens aan vast."
+      }
+    ]
+  },
+  "solutions": {
+    "kicker": "DIGITALE OPLOSSINGEN // HOUSPIE",
+    "title": "Elk bedrijf is anders. Zijn technologie zou dat ook moeten zijn.",
+    "text": "Wij bouwen digitale tools die passen bij jouw manier van werken. Van boekingsbeheer tot de organisatie van klanten en teams.",
+    "items": [
+      {
+        "title": "Vakantieverhuur",
+        "text": "Breng boekingen, accommodaties en beschikbaarheid samen."
+      },
+      {
+        "title": "Schoonmaakbedrijven",
+        "text": "Organiseer klanten, diensten, taken en teams."
+      },
+      {
+        "title": "Toeristische bedrijven",
+        "text": "Beheer activiteiten, klanten en boekingen."
+      },
+      {
+        "title": "Andere bedrijven",
+        "text": "Oplossingen voor specifieke werkprocessen."
+      }
+    ],
+    "ctaTitle": "Heeft jouw zaak iets anders nodig?",
+    "ctaText": "Vertel ons hoe je werkt en we bekijken welke digitale oplossing je kan helpen.",
+    "cta": "Vertel ons over je project"
+  },
+  "calc": {
+    "title": "Wat kost je commissie?",
+    "intro": "Bereken wat rechtstreekse boekingen je per jaar kunnen besparen.",
+    "revenue": "Jaaromzet uit verhuur",
+    "direct": "Gasten die rechtstreeks boeken",
+    "commission": "Commissie van het platform (%)",
+    "hint": "Pas aan naar jouw situatie.",
+    "result": "Mogelijke besparing per jaar",
+    "disclaimer": "Indicatieve berekening: omzet × aandeel rechtstreeks × commissie.",
+    "cta": "Vraag je gratis demo"
+  },
+  "work": {
+    "title": "Ons werk",
+    "intro": "Projecten die we zelf bouwden.",
+    "items": {
+      "guide": {
+        "tag": "Website + reservaties",
+        "title": "Tu Guía en Brujas",
+        "text": "Website van een gidsenbedrijf in Brugge, met reservatiesysteem, reviews en inloggen."
+      },
+      "tourmanager": {
+        "tag": "Software",
+        "title": "TourManager",
+        "text": "Beheerpaneel voor gidsenbedrijven: planning, gidsen en reservaties in één overzicht."
+      }
+    },
+    "next": {
+      "tag": "Volgende",
+      "title": "Jouw project?",
+      "text": "Laat zien wat we voor jouw zaak kunnen doen, gratis en vrijblijvend.",
+      "cta": "Vraag je gratis demo"
+    }
+  },
+  "pricing": {
+    "title": "Tarieven",
+    "intro": "Vaste prijzen voor wat vaststaat, een offerte voor de rest.",
+    "launchNote": "Lanceringsprijs (website en webshop) voor de eerste 5 klanten.",
+    "once": "eenmalig",
+    "from": "vanaf",
+    "onRequest": "Op aanvraag",
+    "monthly": "+ {price} per maand",
+    "launch": "Lanceringsprijs",
+    "vat": "Alle prijzen zijn exclusief 21% btw.",
+    "extras": {
+      "title": "Extra’s en voorwaarden",
+      "items": [
+        "Extra pagina: {extra}. Optioneel beheer: {care} per maand (hosting, SSL en kleine tekstwijzigingen).",
+        "Juridische teksten: geleverd als sjablonen die jij valideert; het is geen juridisch advies.",
+        "Webshop: extra taal {lang} (je levert de teksten zelf aan; professionele vertaling op offerte).",
+        "Webshop: exclusief het Shopify-abonnement, externe apps en speciale functies, tenzij op offerte."
+      ]
+    },
+    "items": {
+      "website": {
+        "name": "Website",
+        "audience": "Zelfstandigen en lokale zaken",
+        "features": [
+          "Tot 5 pagina’s",
+          "Basis-SEO en contactformulier",
+          "Privacy-, cookie- en voorwaardenpagina"
+        ],
+        "cta": "Vraag je vrijblijvende demo"
+      },
+      "shop": {
+        "name": "Webshop",
+        "audience": "Winkels en online verkoop",
+        "features": [
+          "Shopify-design en -configuratie",
+          "Betalingen, verzending en 20 startproducten",
+          "Tot 3 talen en opleiding"
+        ],
+        "cta": "Vraag je vrijblijvende demo"
+      },
+      "booking": {
+        "name": "Website + database + boekingssysteem",
+        "audience": "Verhuur, toerisme en bedrijven met boekingen",
+        "features": [
+          "Website met eigen boekingspagina",
+          "Kalender en beheerpaneel",
+          "Hosting en support inbegrepen"
+        ],
+        "cta": "Vraag je vrijblijvende demo"
+      },
+      "custom": {
+        "name": "Maatwerk",
+        "audience": "Eigen software of koppelingen",
+        "features": [
+          "Eigen software of klantenportaal",
+          "Koppelingen en automatiseringen",
+          "AI mogelijk, prijs apart"
+        ],
+        "cta": "Vraag een offerte"
+      }
+    }
+  },
+  "steps": {
+    "title": "Hoe het werkt",
+    "intro": "Van het eerste gesprek tot de lancering: een duidelijk proces, stap voor stap.",
+    "items": [
+      {
+        "title": "Vertel ons over je project",
+        "text": "We praten over je zaak, je doelen en wat je nodig hebt. We bekijken welke website, webshop of welk systeem je het best kan helpen."
+      },
+      {
+        "title": "We maken een voorstel",
+        "text": "We stellen een oplossing op maat van je project voor, met de omvang van het werk, de functionaliteiten, de timing en een duidelijke offerte."
+      },
+      {
+        "title": "We ontwerpen je visuele voorstel",
+        "text": "We maken een eerste voorstel zodat je ziet hoe je site eruit zou kunnen zien en welke ervaring je toekomstige klanten krijgen. Het is een eerste demonstratie, niet de volledige ontwikkeling."
+      },
+      {
+        "title": "We bouwen je project",
+        "text": "Zodra het ontwerp en de voorwaarden zijn goedgekeurd, bouwen we de site of het systeem, voegen we je inhoud toe en stellen we de afgesproken functies in."
+      },
+      {
+        "title": "We controleren en testen alles",
+        "text": "We controleren of alles goed werkt, zowel op computer als op mobiel. We testen formulieren, boekingen, betalingen en andere functies die in het project zitten."
+      },
+      {
+        "title": "We lanceren en begeleiden je",
+        "text": "We publiceren je project en leggen uit hoe je het gebruikt. Afhankelijk van de dienst kun je ook rekenen op hosting, onderhoud en support."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Vraag je gratis demo",
+    "intro": "Vertel kort wat je nodig hebt. We maken een demo, zonder verplichting.",
+    "name": "Naam",
+    "email": "E-mail",
+    "looking": "Ik zoek",
+    "options": [
+      "Een website",
+      "Boekingskalender voor mijn verhuur",
+      "Een webshop",
+      "Iets op maat"
+    ],
+    "message": "Bericht",
+    "submit": "Vraag demo aan",
+    "sending": "Bezig met verzenden…",
+    "success": "Bedankt! We hebben je bericht ontvangen en antwoorden snel.",
+    "error": "We konden je bericht niet verzenden. Probeer opnieuw of stuur ons een bericht via WhatsApp.",
+    "privacy": "Door het formulier te verzenden ga je ermee akkoord dat we je gegevens gebruiken om je te antwoorden, volgens ons {link}.",
+    "privacyLink": "privacybeleid"
+  },
+  "footer": {
+    "tagline": "Websites en boekingssystemen uit West-Vlaanderen.",
+    "navTitle": "Navigatie",
+    "legalTitle": "Juridisch",
+    "privacy": "Privacybeleid",
+    "cookies": "Cookiebeleid",
+    "terms": "Algemene voorwaarden",
+    "soon": "binnenkort",
+    "rights": "© {year} Houspie · West-Vlaanderen",
+    "address": "Oostlaan, 8850 Ardooie, België",
+    "cookieSettings": "Cookie-instellingen"
+  },
+  "whatsapp": {
+    "label": "Stuur ons een bericht via WhatsApp",
+    "message": "Hallo Houspie, ik wil graag informatie over een website."
+  },
+  "cookiebar": {
+    "title": "Jouw privacy telt",
+    "text": "We gebruiken de technische cookies die nodig zijn om de site te laten werken en, alleen als je akkoord gaat, analytische cookies om te begrijpen hoe ze wordt gebruikt en ze te verbeteren. Meer informatie in ons",
+    "policy": "cookiebeleid",
+    "accept": "Aanvaarden",
+    "reject": "Weigeren"
+  }
+}

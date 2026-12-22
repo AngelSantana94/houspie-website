@@ -1,0 +1,94 @@
+---
+import { useTranslations } from '../i18n';
+import { localePath, type Locale } from '../i18n/config';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
+---
+<div
+  id="cookie-banner"
+  hidden
+  role="dialog"
+  aria-labelledby="cookie-title"
+  aria-describedby="cookie-text"
+  class="fixed inset-x-3 bottom-3 z-50 rounded-2xl border border-base-300 bg-white p-5 shadow-2xl sm:right-auto sm:bottom-6 sm:left-6 sm:max-w-md"
+>
+  <h2 id="cookie-title" class="font-bold">{t('cookiebar.title')}</h2>
+  <p id="cookie-text" class="mt-2 text-sm opacity-80">
+    {t('cookiebar.text')}
+    <a class="link link-secondary" href={localePath(locale, 'cookies/')}>{t('cookiebar.policy')}</a>.
+  </p>
+  <div class="mt-4 grid grid-cols-2 gap-3">
+    <button type="button" class="btn btn-outline btn-sm" data-cookie-choice="reject">{t('cookiebar.reject')}</button>
+    <button type="button" class="btn btn-primary btn-sm" data-cookie-choice="accept">{t('cookiebar.accept')}</button>
+  </div>
+</div>
+
+<script>
+  // Gestión del consentimiento. La elección se guarda en el navegador (localStorage).
+  // Para activar Google Analytics solo hay que definir PUBLIC_GA_ID (ver .env.example):
+  // se cargará únicamente si la persona acepta las cookies analíticas.
+  const GA_ID = import.meta.env.PUBLIC_GA_ID as string | undefined;
+  const KEY = 'houspie-consent';
+  const banner = document.getElementById('cookie-banner') as HTMLElement;
+
+  type Stored = { analytics: boolean; ts: number } | null;
+  const read = (): Stored => {
+    try { return JSON.parse(localStorage.getItem(KEY) ?? 'null'); } catch { return null; }
+  };
+  const write = (analytics: boolean) => {
+    try { localStorage.setItem(KEY, JSON.stringify({ analytics, ts: Date.now() })); } catch { /* sin almacenamiento */ }
+  };
+
+  const setOpen = (open: boolean) => {
+    banner.hidden = !open;
+    document.documentElement.dataset.cookiebar = open ? 'open' : '';
+  };
+
+  let gaLoaded = false;
+  const loadAnalytics = () => {
+    if (!GA_ID || gaLoaded) return;
+    gaLoaded = true;
+    const w = window as unknown as { dataLayer: unknown[]; gtag: (...args: unknown[]) => void };
+    w.dataLayer = w.dataLayer || [];
+    w.gtag = function () { w.dataLayer.push(arguments); };
+    w.gtag('js', new Date());
+    w.gtag('config', GA_ID);
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_ID)}`;
+    document.head.appendChild(s);
+  };
+
+  // Si alguien retira el consentimiento, se borran las cookies de Google Analytics existentes.
+  const clearAnalyticsCookies = () => {
+    const host = location.hostname;
+    const domains = ['', host, `.${host}`, `.${host.split('.').slice(-2).join('.')}`];
+    document.cookie.split(';').map((c) => c.split('=')[0].trim()).filter((n) => n.startsWith('_ga')).forEach((name) => {
+      domains.forEach((d) => {
+        document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${d ? `; domain=${d}` : ''}`;
+      });
+    });
+  };
+
+  const choose = (analytics: boolean) => {
+    write(analytics);
+    setOpen(false);
+    if (analytics) loadAnalytics(); else clearAnalyticsCookies();
+    document.dispatchEvent(new CustomEvent('houspie:consent', { detail: { analytics } }));
+  };
+
+  const saved = read();
+  if (saved === null) setOpen(true);
+  else if (saved.analytics) loadAnalytics();
+
+  banner.querySelectorAll<HTMLButtonElement>('[data-cookie-choice]').forEach((btn) =>
+    btn.addEventListener('click', () => choose(btn.dataset.cookieChoice === 'accept'))
+  );
+
+  // Enlace "Configuración de cookies" del footer: vuelve a abrir el aviso.
+  document.addEventListener('click', (e) => {
+    if ((e.target as HTMLElement).closest('[data-cookie-settings]')) setOpen(true);
+  });
+</script>

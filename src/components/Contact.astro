@@ -1,0 +1,81 @@
+---
+import { contact } from '../data/contact';
+import { useTranslations } from '../i18n';
+import { localePath, type Locale } from '../i18n/config';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { t, get } = useTranslations(locale);
+const options = get<string[]>('contact.options');
+const privacyNote = t('contact.privacy').replace(
+  '{link}',
+  `<a class="link link-secondary" href="${localePath(locale, 'privacy/')}">${t('contact.privacyLink')}</a>`
+);
+---
+<section id="contact" class="mx-auto max-w-xl px-4 pb-24">
+  <h2 class="text-3xl font-extrabold">{t('contact.title')}</h2>
+  <p class="mt-2 opacity-75">{t('contact.intro')}</p>
+  <form
+    id="contact-form"
+    class="mt-6 grid gap-2"
+    data-endpoint={contact.formEndpoint}
+    data-sending={t('contact.sending')}
+    data-success={t('contact.success')}
+    data-error={t('contact.error')}
+  >
+    <input type="hidden" name="language" value={locale} />
+    <!-- Campo trampa para bots: las personas no lo ven ni lo rellenan -->
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0" />
+    <label class="fieldset"><span class="fieldset-legend">{t('contact.name')}</span><input class="input w-full" name="name" required autocomplete="name" /></label>
+    <label class="fieldset"><span class="fieldset-legend">{t('contact.email')}</span><input class="input w-full" type="email" name="email" required autocomplete="email" /></label>
+    <label class="fieldset"><span class="fieldset-legend">{t('contact.looking')}</span>
+      <select class="select w-full" name="type">{options.map((o) => <option>{o}</option>)}</select>
+    </label>
+    <label class="fieldset"><span class="fieldset-legend">{t('contact.message')}</span><textarea class="textarea w-full" name="message" rows="4"></textarea></label>
+    <button class="btn btn-primary btn-lg mt-3" type="submit">{t('contact.submit')}</button>
+    <p class="mt-1 text-xs opacity-70" set:html={privacyNote} />
+    <p id="form-status" class="mt-2 font-medium" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#contact-form');
+  const status = document.querySelector<HTMLParagraphElement>('#form-status');
+  const button = form?.querySelector<HTMLButtonElement>('button[type="submit"]');
+
+  const show = (text: string, kind: 'info' | 'ok' | 'error') => {
+    if (!status) return;
+    status.textContent = text;
+    status.className = `mt-2 font-medium ${kind === 'ok' ? 'text-success' : kind === 'error' ? 'text-error' : 'opacity-75'}`;
+  };
+
+  form?.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const data = Object.fromEntries(new FormData(form)) as Record<string, string>;
+    if (data._honey) return; // un bot rellenó el campo trampa: se ignora sin avisar
+
+    button?.setAttribute('disabled', '');
+    show(form.dataset.sending ?? '', 'info');
+    try {
+      const res = await fetch(form.dataset.endpoint ?? '', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          ...data,
+          _subject: `Houspie · ${data.type} · ${data.name}`,
+          _replyto: data.email,
+          _template: 'table',
+          _captcha: 'false',
+        }),
+      });
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || json.success === false || json.success === 'false') throw new Error('send failed');
+      show(form.dataset.success ?? '', 'ok');
+      form.reset();
+    } catch {
+      show(form.dataset.error ?? '', 'error');
+    } finally {
+      button?.removeAttribute('disabled');
+    }
+  });
+</script>

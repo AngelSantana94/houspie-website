@@ -1,0 +1,92 @@
+---
+import { demoProperties, type Source } from '../data/demo';
+import { useTranslations } from '../i18n';
+import { localeMeta, type Locale } from '../i18n/config';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
+const intl = localeMeta[locale].intl;
+
+// Semana actual en el momento del build (datos de reservas ficticios)
+const today = new Date();
+const todayIndex = (today.getDay() + 6) % 7;
+const monday = new Date(today.getFullYear(), today.getMonth(), today.getDate() - todayIndex);
+const days = Array.from({ length: 7 }, (_, i) => new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + i));
+const range = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'long', year: 'numeric' }).formatRange(days[0], days[6]);
+const weekday = new Intl.DateTimeFormat(intl, { weekday: 'short' });
+
+const barClass: Record<Source, string> = {
+  airbnb: 'bg-secondary text-secondary-content',
+  booking: 'bg-primary text-primary-content',
+  direct: 'bg-accent text-accent-content',
+};
+const dotClass: Record<Source, string> = { airbnb: 'bg-secondary', booking: 'bg-primary', direct: 'bg-accent' };
+const sources: Source[] = ['airbnb', 'booking', 'direct'];
+const cols = 'grid-cols-[3.5rem_repeat(7,minmax(0,1fr))] sm:grid-cols-[5.5rem_repeat(7,minmax(0,1fr))]';
+---
+<div class="rounded-3xl bg-base-200 p-4 sm:p-6">
+  <div class="flex justify-end">
+    <div class="badge badge-success h-auto gap-2 rounded-box px-4 py-3 text-xl shadow-lg sm:text-2xl">{t('hero.badgeSpeed')}</div>
+  </div>
+
+  <div class="card mt-3 bg-white shadow-xl" role="img" aria-label={t('calendar.label')}>
+    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-base-300 px-3 py-3 sm:px-4">
+      <div class="flex items-center gap-2">
+        <span class="grid size-6 place-items-center rounded-field border border-base-300 text-sm" aria-hidden="true">‹</span>
+        <p class="text-sm font-bold sm:text-base">{range}</p>
+        <span class="grid size-6 place-items-center rounded-field border border-base-300 text-sm" aria-hidden="true">›</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="badge badge-ghost badge-sm">{t('calendar.example')}</span>
+        <div class="join text-xs font-semibold" aria-hidden="true">
+          <span class="join-item bg-neutral px-2.5 py-1 text-neutral-content">{t('calendar.week')}</span>
+          <span class="join-item border border-base-300 px-2.5 py-1">{t('calendar.month')}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="p-2 sm:p-3">
+      <div class:list={['grid text-center', cols]}>
+        <div></div>
+        {days.map((d, i) => (
+          <div class:list={['py-1.5', i === todayIndex && 'rounded-t-lg bg-base-200']}>
+            <p class="font-mono text-[10px] uppercase opacity-60">{weekday.format(d)}</p>
+            <p class="text-base font-extrabold sm:text-lg">{d.getDate()}</p>
+          </div>
+        ))}
+      </div>
+
+      {demoProperties.map((row) => (
+        <div class:list={['grid items-stretch border-t border-base-300', cols]}>
+          <p class="flex items-center truncate pr-1 text-[10px] font-semibold sm:text-xs" style="grid-column:1;grid-row:1">{row.name}</p>
+          {days.map((_, i) => (
+            <div class:list={['min-h-12', i === todayIndex && 'bg-base-200', i > 0 && 'border-l border-base-300/60']} style={`grid-column:${i + 2};grid-row:1`}></div>
+          ))}
+          {row.bookings.map((b) => (
+            <div
+              class:list={['z-10 my-1 flex min-w-0 items-center gap-1 px-1.5 shadow-sm', barClass[b.source], b.continued ? 'mr-0.5 rounded-r-lg' : 'mx-0.5 rounded-lg']}
+              style={`grid-column:${b.start + 2} / span ${b.len};grid-row:1`}
+            >
+              <div class="min-w-0 leading-tight">
+                <p class="truncate text-[10px] font-bold sm:text-xs">{b.guest}</p>
+                <p class="hidden truncate text-[10px] opacity-85 sm:block">{t(`calendar.sources.${b.source}`)} · {t('calendar.nights', { count: b.len })}</p>
+              </div>
+              <span class="ml-auto hidden size-4 shrink-0 place-items-center rounded-full bg-white/25 text-[10px] md:grid" aria-hidden="true">✓</span>
+            </div>
+          ))}
+        </div>
+      ))}
+    </div>
+
+    <ul class="flex flex-wrap gap-x-4 gap-y-1 border-t border-base-300 px-3 py-2.5 text-xs sm:px-4">
+      {sources.map((s) => (
+        <li class="flex items-center gap-1.5"><span class:list={['size-2.5 rounded-full', dotClass[s]]}></span>{t(`calendar.sources.${s}`)}</li>
+      ))}
+    </ul>
+  </div>
+
+  <div class="mt-4">
+    <div class="badge badge-success h-auto rounded-box px-4 py-3 text-lg shadow-lg">{t('hero.badgeSeo')}</div>
+  </div>
+</div>

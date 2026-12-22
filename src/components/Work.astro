@@ -1,0 +1,33 @@
+---
+import { useTranslations } from '../i18n';
+import type { Locale } from '../i18n/config';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
+// Proyectos propios, sin enlace (de momento están en español). Para enlazar uno: añadir href.
+const projects = [{ id: 'guide' }, { id: 'tourmanager' }];
+---
+<section id="werk" class="mx-auto max-w-6xl px-4 py-20">
+  <h2 class="text-3xl font-extrabold">{t('work.title')}</h2>
+  <p class="mt-2 opacity-75">{t('work.intro')}</p>
+  <div class="mt-8 grid gap-6 md:grid-cols-3">
+    {projects.map((p) => (
+      <article class="card border border-base-300 bg-white/60">
+        <div class="card-body">
+          <span class="badge badge-outline badge-secondary">{t(`work.items.${p.id}.tag`)}</span>
+          <h3 class="card-title">{t(`work.items.${p.id}.title`)}</h3>
+          <p>{t(`work.items.${p.id}.text`)}</p>
+        </div>
+      </article>
+    ))}
+    <article class="card border border-dashed border-secondary/60">
+      <div class="card-body items-start">
+        <span class="badge badge-secondary">{t('work.next.tag')}</span>
+        <h3 class="card-title">{t('work.next.title')}</h3>
+        <p>{t('work.next.text')}</p>
+        <div class="card-actions mt-2"><a class="btn btn-secondary btn-sm" href="#contact">{t('work.next.cta')}</a></div>
+      </div>
+    </article>
+  </div>
+</section>

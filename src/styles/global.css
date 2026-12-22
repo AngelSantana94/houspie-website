@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: false;
+}
+
+/* Colores de la marca: cambiar aquí y se actualiza toda la página */
+@plugin "daisyui/theme" {
+  name: "houspie";
+  default: true;
+  color-scheme: light;
+  --color-base-100: #f6f5f0;
+  --color-base-200: #efe8e0;
+  --color-base-300: #e2dcd3;
+  --color-base-content: #1f2a37;
+  --color-primary: #2a3744;
+  --color-primary-content: #ffffff;
+  --color-secondary: #a95535;
+  --color-secondary-content: #ffffff;
+  --color-accent: #0d7a4a;
+  --color-accent-content: #ffffff;
+  --color-neutral: #1f2a37;
+  --color-neutral-content: #f6f5f0;
+  --color-success: #0d8a52;
+  --color-success-content: #ffffff;
+  --radius-selector: 0.375rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.875rem;
+  --border: 1px;
+  --depth: 0;
+}
+
+@theme {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 6rem; } /* hueco para el header fijo */
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "title": "Houspie | Webs y sistemas de reservas",
+    "description": "Webs rápidas a medida, tiendas Shopify y calendarios de reservas para propietarios de alquileres en Flandes Occidental. Pide tu demo gratis."
+  },
+  "a11y": {
+    "mainNav": "Menú principal",
+    "language": "Elegir idioma",
+    "menu": "Menú",
+    "footerNav": "Navegación"
+  },
+  "nav": {
+    "services": "Servicios",
+    "rental": "Alquiler",
+    "work": "Trabajos",
+    "pricing": "Tarifas",
+    "contact": "Contacto",
+    "cta": "Demo gratis",
+    "solutions": "Soluciones",
+    "whatsapp": "WhatsApp",
+    "form": "Formulario"
+  },
+  "hero": {
+    "kicker": "WEBS // SHOPIFY // SOFTWARE",
+    "titleAccent": "Más",
+    "words": ["visibilidad", "confianza", "clientes"],
+    "title": "para tu negocio.",
+    "text": "Hoy tus clientes te buscan en Google antes de llamarte. Si no te encuentran, o tu web da mala imagen, se van con otro. Creamos webs profesionales que te hacen visible, generan confianza y convierten visitas en clientes.",
+    "ctaPrimary": "Pide tu demo sin compromiso",
+    "ctaSecondary": "Ver los paquetes",
+    "trust": [
+      "Demo gratuita de tu web",
+      "Precio cerrado, sin sorpresas",
+      "Sin compromiso de pago"
+    ],
+    "imageAlt": "Ejemplo de web profesional de Houspie en portátil y móvil"
+  },
+  "calendar": {
+    "label": "Ejemplo del calendario de reservas con reservas de Airbnb, Booking.com y reservas directas",
+    "example": "Ejemplo",
+    "week": "Semana",
+    "month": "Mes",
+    "nights": "{count} noches",
+    "sources": {
+      "airbnb": "Airbnb",
+      "booking": "Booking.com",
+      "direct": "Directa"
+    }
+  },
+  "services": {
+    "more": "Más info",
+    "from": "Desde {price}",
+    "featured": "Principal",
+    "groups": {
+      "presence": "TU PRESENCIA DIGITAL",
+      "expand": "Ver soluciones avanzadas",
+      "collapse": "Ocultar",
+      "advanced": "PARA CRECER Y AUTOMATIZAR",
+      "advancedText": "Cuando tu web ya funciona, te ayudamos a ahorrar tiempo y a gestionar mejor tu negocio."
+    },
+    "items": {
+      "website": {
+        "title": "Diseño web",
+        "text": "Creamos páginas web profesionales, rápidas y adaptadas a tu negocio para transmitir confianza, mejorar tu presencia online y conseguir nuevas oportunidades de clientes."
+      },
+      "domain": {
+        "title": "Dominio y hosting",
+        "text": "Todo lo necesario para tener tu negocio online. Gestionamos tu dominio, alojamiento y configuración técnica para que tu página esté siempre accesible."
+      },
+      "seo": {
+        "title": "SEO y posicionamiento",
+        "text": "Preparamos tu web para que los buscadores entiendan tu contenido y tus potenciales clientes puedan encontrarte. Optimizamos los aspectos técnicos y el SEO básico."
+      },
+      "shop": {
+        "title": "Tiendas online",
+        "text": "Vende tus productos por Internet con una tienda online profesional. Configuramos tu catálogo, pagos y envíos para que puedas gestionar tus ventas fácilmente."
+      },
+      "maintenance": {
+        "title": "Mantenimiento web",
+        "text": "Mantenemos tu página actualizada, segura y funcionando correctamente. Cada mes hacemos pruebas para detectar errores y, si aparece alguno, lo corregimos. Tú te centras en tu negocio, nosotros en lo técnico."
+      },
+      "booking": {
+        "title": "Reservas y gestión",
+        "text": "Centraliza tus reservas, clientes y disponibilidad en un solo lugar. Conectamos tus herramientas para reducir tareas manuales y simplificar la gestión diaria."
+      },
+      "automation": {
+        "title": "Automatizaciones e IA",
+        "text": "Automatizamos tareas repetitivas e incorporamos inteligencia artificial para atender consultas, gestionar solicitudes y ahorrar tiempo en tu negocio."
+      },
+      "software": {
+        "title": "Software a medida",
+        "text": "Desarrollamos aplicaciones y sistemas personalizados que se adaptan a la forma de trabajar de tu empresa. Tecnología diseñada para resolver necesidades concretas."
+      }
+    }
+  },
+  "why": {
+    "title": "Por qué Houspie",
+    "items": [
+      {
+        "title": "Primero ver, luego decidir",
+        "text": "Te enseñamos cómo quedaría tu web con una demo gratuita antes de que pagues nada."
+      },
+      {
+        "title": "Precios fijos",
+        "text": "Sabes de antemano lo que cuesta. Sin plugins ni licencias que se renuevan sin que te enteres."
+      },
+      {
+        "title": "Sin compromiso de pago",
+        "text": "Si la demo no te convence, no pasa nada: no pagas ni te obligas a nada."
+      }
+    ]
+  },
+  "solutions": {
+    "kicker": "SOLUCIONES DIGITALES // HOUSPIE",
+    "title": "Cada negocio es diferente. Su tecnología también debería serlo.",
+    "text": "Creamos herramientas digitales que se adaptan a tu forma de trabajar. Desde la gestión de reservas hasta la organización de clientes y equipos.",
+    "items": [
+      {
+        "title": "Alquileres vacacionales",
+        "text": "Centraliza reservas, alojamientos y disponibilidad."
+      },
+      {
+        "title": "Empresas de limpieza",
+        "text": "Organiza clientes, servicios, tareas y equipos."
+      },
+      {
+        "title": "Empresas turísticas",
+        "text": "Gestiona actividades, clientes y reservas."
+      },
+      {
+        "title": "Otras empresas",
+        "text": "Soluciones adaptadas a procesos específicos."
+      }
+    ],
+    "ctaTitle": "¿Tu negocio necesita algo diferente?",
+    "ctaText": "Cuéntanos cómo trabajas y estudiaremos qué solución digital puede ayudarte.",
+    "cta": "Cuéntanos tu proyecto"
+  },
+  "calc": {
+    "title": "¿Cuánto te cuesta la comisión?",
+    "intro": "Calcula lo que pueden ahorrarte al año las reservas directas.",
+    "revenue": "Ingresos anuales por alquiler",
+    "direct": "Huéspedes que reservan directamente",
+    "commission": "Comisión de la plataforma (%)",
+    "hint": "Ajústalo a tu caso.",
+    "result": "Ahorro posible al año",
+    "disclaimer": "Cálculo orientativo: ingresos × porcentaje directo × comisión.",
+    "cta": "Pide tu demo gratis"
+  },
+  "work": {
+    "title": "Nuestro trabajo",
+    "intro": "Proyectos que hemos construido nosotros.",
+    "items": {
+      "guide": {
+        "tag": "Web + reservas",
+        "title": "Tu Guía en Brujas",
+        "text": "Web de una empresa de guías en Brujas, con sistema de reservas, reseñas e inicio de sesión."
+      },
+      "tourmanager": {
+        "tag": "Software",
+        "title": "TourManager",
+        "text": "Panel de gestión para empresas de guías: planificación, guías y reservas en una sola vista."
+      }
+    },
+    "next": {
+      "tag": "Siguiente",
+      "title": "¿Tu proyecto?",
+      "text": "Descubre lo que podemos hacer por tu negocio, gratis y sin compromiso.",
+      "cta": "Pide tu demo gratis"
+    }
+  },
+  "pricing": {
+    "title": "Tarifas",
+    "intro": "Precios fijos para lo que es fijo, presupuesto para el resto.",
+    "launchNote": "Precio de lanzamiento (web y tienda) para los 5 primeros clientes.",
+    "once": "pago único",
+    "from": "desde",
+    "onRequest": "Bajo petición",
+    "monthly": "+ {price} al mes",
+    "launch": "Precio de lanzamiento",
+    "vat": "Todos los precios son sin IVA (21 %).",
+    "extras": {
+      "title": "Extras y condiciones",
+      "items": [
+        "Página extra: {extra}. Mantenimiento opcional: {care} al mes (alojamiento, SSL y pequeños cambios de texto).",
+        "Textos legales: se entregan como plantillas que debes validar tú; no son asesoramiento jurídico.",
+        "Tienda: idioma adicional {lang} (los textos los facilitas tú; la traducción profesional se presupuesta aparte).",
+        "Tienda: no incluye la suscripción de Shopify, aplicaciones externas ni funcionalidades especiales, salvo presupuesto."
+      ]
+    },
+    "items": {
+      "website": {
+        "name": "Web",
+        "audience": "Autónomos y negocios locales",
+        "features": [
+          "Hasta 5 páginas",
+          "SEO básico y formulario de contacto",
+          "Privacidad, cookies y condiciones"
+        ],
+        "cta": "Pide tu demo sin compromiso"
+      },
+      "shop": {
+        "name": "Tienda online",
+        "audience": "Comercios y venta online",
+        "features": [
+          "Diseño y configuración de Shopify",
+          "Pagos, envíos y 20 productos iniciales",
+          "Hasta 3 idiomas y formación"
+        ],
+        "cta": "Pide tu demo sin compromiso"
+      },
+      "booking": {
+        "name": "Web + base de datos + sistema de reservas",
+        "audience": "Alquileres, turismo y negocios con reservas",
+        "features": [
+          "Web con página de reservas propia",
+          "Calendario y panel de gestión",
+          "Alojamiento y soporte incluidos"
+        ],
+        "cta": "Pide tu demo sin compromiso"
+      },
+      "custom": {
+        "name": "A medida",
+        "audience": "Software propio o integraciones",
+        "features": [
+          "Software propio o portal de clientes",
+          "Integraciones y automatizaciones",
+          "IA posible, precio aparte"
+        ],
+        "cta": "Pide un presupuesto"
+      }
+    }
+  },
+  "steps": {
+    "title": "Cómo funciona",
+    "intro": "De la primera conversación al lanzamiento: un proceso claro, paso a paso.",
+    "items": [
+      {
+        "title": "Nos cuentas tu proyecto",
+        "text": "Hablamos sobre tu negocio, tus objetivos y lo que necesitas. Analizamos qué tipo de web, tienda online o sistema puede ayudarte mejor."
+      },
+      {
+        "title": "Preparamos una propuesta",
+        "text": "Te presentamos una solución adaptada a tu proyecto, con el alcance del trabajo, las funcionalidades, los plazos y un presupuesto claro."
+      },
+      {
+        "title": "Diseñamos tu propuesta visual",
+        "text": "Creamos una primera propuesta para que puedas ver cómo podría quedar tu web y qué experiencia tendrán tus futuros clientes. Es una demostración inicial, no el desarrollo completo."
+      },
+      {
+        "title": "Desarrollamos tu proyecto",
+        "text": "Una vez aprobado el diseño y las condiciones, construimos la web o sistema, incorporamos los contenidos y configuramos las funcionalidades acordadas."
+      },
+      {
+        "title": "Revisamos y ponemos todo a prueba",
+        "text": "Comprobamos que todo funcione correctamente, tanto en ordenador como en móvil. Revisamos formularios, reservas, pagos y demás funciones incluidas en el proyecto."
+      },
+      {
+        "title": "Lanzamos y te acompañamos",
+        "text": "Publicamos tu proyecto y te explicamos cómo utilizarlo. Según el servicio contratado, podrás contar también con alojamiento, mantenimiento y soporte."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Pide tu demo gratis",
+    "intro": "Cuéntanos brevemente lo que necesitas. Hacemos una demo, sin compromiso.",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "looking": "Busco",
+    "options": [
+      "Una web",
+      "Calendario de reservas para mi alquiler",
+      "Una tienda online",
+      "Algo a medida"
+    ],
+    "message": "Mensaje",
+    "submit": "Solicitar demo",
+    "sending": "Enviando…",
+    "success": "¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.",
+    "error": "No hemos podido enviar el mensaje. Inténtalo de nuevo o escríbenos por WhatsApp.",
+    "privacy": "Al enviar el formulario aceptas que usemos tus datos para responderte, según nuestra {link}.",
+    "privacyLink": "política de privacidad"
+  },
+  "footer": {
+    "tagline": "Webs y sistemas de reservas desde Flandes Occidental.",
+    "navTitle": "Navegación",
+    "legalTitle": "Legal",
+    "privacy": "Política de privacidad",
+    "cookies": "Política de cookies",
+    "terms": "Condiciones generales",
+    "soon": "próximamente",
+    "rights": "© {year} Houspie · Flandes Occidental",
+    "address": "Oostlaan, 8850 Ardooie, Bélgica",
+    "cookieSettings": "Configuración de cookies"
+  },
+  "whatsapp": {
+    "label": "Escríbenos por WhatsApp",
+    "message": "Hola Houspie, me gustaría pedir información sobre una web."
+  },
+  "cookiebar": {
+    "title": "Tu privacidad importa",
+    "text": "Usamos las cookies técnicas necesarias para que la web funcione y, solo si lo aceptas, cookies analíticas para entender cómo se usa y mejorarla. Más información en nuestra",
+    "policy": "política de cookies",
+    "accept": "Aceptar",
+    "reject": "Rechazar"
+  }
+}

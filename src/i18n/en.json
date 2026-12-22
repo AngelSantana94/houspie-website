@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "title": "Houspie | Websites & booking systems",
+    "description": "Fast custom websites, Shopify stores and booking calendars for holiday-rental owners in West Flanders. Ask for your free demo."
+  },
+  "a11y": {
+    "mainNav": "Main menu",
+    "language": "Choose language",
+    "menu": "Menu",
+    "footerNav": "Navigation"
+  },
+  "nav": {
+    "services": "Services",
+    "rental": "Rentals",
+    "work": "Work",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "cta": "Free demo",
+    "solutions": "Solutions",
+    "whatsapp": "WhatsApp",
+    "form": "Form"
+  },
+  "hero": {
+    "kicker": "WEBSITES // SHOPIFY // SOFTWARE",
+    "titleAccent": "More",
+    "words": ["visibility", "trust", "customers"],
+    "title": "for your business.",
+    "text": "Today your customers search for you on Google before they call. If they can't find you, or your site looks off, they go to someone else. We build professional websites that make you visible, build trust and turn visitors into customers.",
+    "ctaPrimary": "Request your no-obligation demo",
+    "ctaSecondary": "See the packages",
+    "trust": [
+      "Free demo of your site",
+      "Fixed price, no surprises",
+      "No payment commitment"
+    ],
+    "imageAlt": "Example of a professional Houspie website on laptop and phone"
+  },
+  "calendar": {
+    "label": "Example of the booking calendar with reservations from Airbnb, Booking.com and direct bookings",
+    "example": "Example",
+    "week": "Week",
+    "month": "Month",
+    "nights": "{count} nights",
+    "sources": {
+      "airbnb": "Airbnb",
+      "booking": "Booking.com",
+      "direct": "Direct"
+    }
+  },
+  "services": {
+    "more": "More info",
+    "from": "From {price}",
+    "featured": "Main",
+    "groups": {
+      "presence": "YOUR DIGITAL PRESENCE",
+      "expand": "See advanced solutions",
+      "collapse": "Hide",
+      "advanced": "TO GROW AND AUTOMATE",
+      "advancedText": "Once your site is working, we help you save time and run your business better."
+    },
+    "items": {
+      "website": {
+        "title": "Web design",
+        "text": "We build professional, fast websites tailored to your business to build trust, strengthen your online presence and bring in new customer opportunities."
+      },
+      "domain": {
+        "title": "Domain & hosting",
+        "text": "Everything you need to get your business online. We handle your domain, hosting and technical setup so your site is always available."
+      },
+      "seo": {
+        "title": "SEO & search ranking",
+        "text": "We prepare your site so search engines understand your content and potential customers can find you. We optimise the technical side and the SEO basics."
+      },
+      "shop": {
+        "title": "Online shops",
+        "text": "Sell your products online with a professional store. We set up your catalogue, payments and shipping so you can manage sales with ease."
+      },
+      "maintenance": {
+        "title": "Website maintenance",
+        "text": "We keep your site up to date, secure and running smoothly. Every month we run tests to catch bugs and fix any that appear. You focus on your business, we take care of the technical side."
+      },
+      "booking": {
+        "title": "Bookings & management",
+        "text": "Bring your bookings, customers and availability together in one place. We connect your tools to cut manual work and simplify day-to-day management."
+      },
+      "automation": {
+        "title": "Automation & AI",
+        "text": "We automate repetitive tasks and add artificial intelligence to answer enquiries, handle requests and save you time."
+      },
+      "software": {
+        "title": "Custom software",
+        "text": "We build custom applications and systems that fit the way your company works. Technology designed to solve specific needs."
+      }
+    }
+  },
+  "why": {
+    "title": "Why Houspie",
+    "items": [
+      {
+        "title": "See it first, then decide",
+        "text": "We show you how your site would look with a free demo before you pay anything."
+      },
+      {
+        "title": "Fixed prices",
+        "text": "You know the cost upfront. No plugins or licences that renew without you noticing."
+      },
+      {
+        "title": "No payment commitment",
+        "text": "If the demo doesn't convince you, no problem: you don't pay and you're not obliged to anything."
+      }
+    ]
+  },
+  "solutions": {
+    "kicker": "DIGITAL SOLUTIONS // HOUSPIE",
+    "title": "Every business is different. Its technology should be too.",
+    "text": "We build digital tools that adapt to the way you work. From managing bookings to organising customers and teams.",
+    "items": [
+      {
+        "title": "Holiday rentals",
+        "text": "Bring bookings, properties and availability together."
+      },
+      {
+        "title": "Cleaning companies",
+        "text": "Organise customers, services, tasks and teams."
+      },
+      {
+        "title": "Tourism businesses",
+        "text": "Manage activities, customers and bookings."
+      },
+      {
+        "title": "Other businesses",
+        "text": "Solutions tailored to specific processes."
+      }
+    ],
+    "ctaTitle": "Does your business need something different?",
+    "ctaText": "Tell us how you work and we'll look at which digital solution can help.",
+    "cta": "Tell us about your project"
+  },
+  "calc": {
+    "title": "What does your commission cost?",
+    "intro": "Work out what direct bookings could save you each year.",
+    "revenue": "Yearly rental revenue",
+    "direct": "Guests booking directly",
+    "commission": "Platform commission (%)",
+    "hint": "Adjust to your situation.",
+    "result": "Possible saving per year",
+    "disclaimer": "Indicative calculation: revenue × direct share × commission.",
+    "cta": "Ask for your free demo"
+  },
+  "work": {
+    "title": "Our work",
+    "intro": "Projects we built ourselves.",
+    "items": {
+      "guide": {
+        "tag": "Website + reservations",
+        "title": "Tu Guía en Brujas",
+        "text": "Website for a tour-guide company in Bruges, with a reservation system, reviews and login."
+      },
+      "tourmanager": {
+        "tag": "Software",
+        "title": "TourManager",
+        "text": "Management panel for guide companies: scheduling, guides and reservations in one overview."
+      }
+    },
+    "next": {
+      "tag": "Next",
+      "title": "Your project?",
+      "text": "See what we can do for your business, free and without obligation.",
+      "cta": "Ask for your free demo"
+    }
+  },
+  "pricing": {
+    "title": "Pricing",
+    "intro": "Fixed prices for what is fixed, a quote for the rest.",
+    "launchNote": "Launch price (website and shop) for the first 5 customers.",
+    "once": "one-off",
+    "from": "from",
+    "onRequest": "On request",
+    "monthly": "+ {price} per month",
+    "launch": "Launch price",
+    "vat": "All prices exclude 21% VAT.",
+    "extras": {
+      "title": "Extras and conditions",
+      "items": [
+        "Extra page: {extra}. Optional care plan: {care} per month (hosting, SSL and small text changes).",
+        "Legal texts: supplied as templates for you to validate; they are not legal advice.",
+        "Shop: extra language {lang} (you supply the texts; professional translation is quoted separately).",
+        "Shop: excludes the Shopify subscription, external apps and special features, unless quoted."
+      ]
+    },
+    "items": {
+      "website": {
+        "name": "Website",
+        "audience": "Self-employed and local businesses",
+        "features": [
+          "Up to 5 pages",
+          "Basic SEO and contact form",
+          "Privacy, cookie and terms pages"
+        ],
+        "cta": "Get your no-obligation demo"
+      },
+      "shop": {
+        "name": "Web shop",
+        "audience": "Shops and online sales",
+        "features": [
+          "Shopify design and setup",
+          "Payments, shipping and 20 starter products",
+          "Up to 3 languages and training"
+        ],
+        "cta": "Get your no-obligation demo"
+      },
+      "booking": {
+        "name": "Website + database + booking system",
+        "audience": "Rentals, tourism and businesses with bookings",
+        "features": [
+          "Website with your own booking page",
+          "Calendar and management panel",
+          "Hosting and support included"
+        ],
+        "cta": "Get your no-obligation demo"
+      },
+      "custom": {
+        "name": "Custom",
+        "audience": "Your own software or integrations",
+        "features": [
+          "Your own software or client portal",
+          "Integrations and automations",
+          "AI possible, priced separately"
+        ],
+        "cta": "Request a quote"
+      }
+    }
+  },
+  "steps": {
+    "title": "How it works",
+    "intro": "From the first conversation to launch: a clear, step-by-step process.",
+    "items": [
+      {
+        "title": "Tell us about your project",
+        "text": "We talk about your business, your goals and what you need. We look at which kind of website, online shop or system can help you best."
+      },
+      {
+        "title": "We prepare a proposal",
+        "text": "We present a solution tailored to your project, with the scope of work, features, timeline and a clear quote."
+      },
+      {
+        "title": "We design your visual proposal",
+        "text": "We create a first proposal so you can see how your site could look and what experience your future customers will have. It is an initial demonstration, not the full development."
+      },
+      {
+        "title": "We build your project",
+        "text": "Once the design and terms are approved, we build the site or system, add your content and set up the agreed features."
+      },
+      {
+        "title": "We review and test everything",
+        "text": "We check that everything works properly on both desktop and mobile. We test forms, bookings, payments and any other features included in the project."
+      },
+      {
+        "title": "We launch and support you",
+        "text": "We publish your project and show you how to use it. Depending on the service you choose, you can also count on hosting, maintenance and support."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Ask for your free demo",
+    "intro": "Tell us briefly what you need. We build a demo, with no obligation.",
+    "name": "Name",
+    "email": "Email",
+    "looking": "I am looking for",
+    "options": [
+      "A website",
+      "A booking calendar for my rentals",
+      "A web shop",
+      "Something custom"
+    ],
+    "message": "Message",
+    "submit": "Request demo",
+    "sending": "Sending…",
+    "success": "Thank you! We’ve received your message and will reply soon.",
+    "error": "We couldn’t send your message. Please try again or write to us on WhatsApp.",
+    "privacy": "By submitting the form you agree that we use your data to reply to you, as described in our {link}.",
+    "privacyLink": "privacy policy"
+  },
+  "footer": {
+    "tagline": "Websites and booking systems from West Flanders.",
+    "navTitle": "Navigation",
+    "legalTitle": "Legal",
+    "privacy": "Privacy policy",
+    "cookies": "Cookie policy",
+    "terms": "Terms and conditions",
+    "soon": "coming soon",
+    "rights": "© {year} Houspie · West Flanders",
+    "address": "Oostlaan, 8850 Ardooie, Belgium",
+    "cookieSettings": "Cookie settings"
+  },
+  "whatsapp": {
+    "label": "Message us on WhatsApp",
+    "message": "Hello Houspie, I’d like some information about a website."
+  },
+  "cookiebar": {
+    "title": "Your privacy matters",
+    "text": "We use the technical cookies needed for the site to work and, only if you accept, analytics cookies to understand how it is used and improve it. More information in our",
+    "policy": "cookie policy",
+    "accept": "Accept",
+    "reject": "Reject"
+  }
+}

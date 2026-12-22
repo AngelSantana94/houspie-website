@@ -1,0 +1,72 @@
+---
+import { money, prices } from '../data/pricing';
+import { useTranslations } from '../i18n';
+import type { Locale } from '../i18n/config';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { t, get } = useTranslations(locale);
+
+interface PlanConfig {
+  id: string; price: number | null; from?: boolean; once?: boolean;
+  monthly?: number; featured?: boolean; launch?: boolean;
+}
+const plans: PlanConfig[] = [
+  { id: 'website', price: prices.website, once: true, launch: true, featured: true },
+  { id: 'shop', price: prices.shop, once: true, launch: true },
+  { id: 'booking', price: prices.rentalSetup, from: true, once: true, monthly: prices.rentalMonthly },
+  { id: 'custom', price: null },
+];
+
+const vars: Record<string, string> = {
+  extra: money(locale, prices.extraPage),
+  care: money(locale, prices.care),
+  lang: money(locale, prices.extraLanguage),
+};
+const extras = get<string[]>('pricing.extras.items').map((s) =>
+  Object.entries(vars).reduce((txt, [k, v]) => txt.replaceAll(`{${k}}`, v), s)
+);
+---
+<section id="tarieven" class="bg-base-200">
+  <div class="mx-auto max-w-6xl px-4 py-14">
+    <h2 class="text-3xl font-extrabold">{t('pricing.title')}</h2>
+    <p class="mt-2 opacity-75">
+      {t('pricing.intro')} <strong class="font-semibold text-secondary">{t('pricing.launchNote')}</strong>
+    </p>
+
+    <div class="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+      {plans.map((plan) => {
+        const key = `pricing.items.${plan.id}`;
+        return (
+          <article class:list={['card bg-base-100', plan.featured && 'border-2 border-secondary shadow-xl']}>
+            <div class="card-body gap-2 p-4">
+              {plan.launch && <span class="badge badge-secondary badge-sm w-fit">{t('pricing.launch')}</span>}
+              <h3 class="card-title text-lg leading-tight">{t(`${key}.name`)}</h3>
+              <p class="min-h-10 text-sm opacity-70">{t(`${key}.audience`)}</p>
+              <p class="flex flex-wrap items-baseline gap-x-2">
+                {plan.from && <span class="text-sm opacity-70">{t('pricing.from')}</span>}
+                <span class="text-3xl font-extrabold">{plan.price === null ? t('pricing.onRequest') : money(locale, plan.price)}</span>
+                {plan.once && <span class="text-sm opacity-70">{t('pricing.once')}</span>}
+              </p>
+              {plan.monthly && <p class="font-semibold text-secondary">{t('pricing.monthly', { price: money(locale, plan.monthly) })}</p>}
+              <ul class="my-2 grow space-y-1.5 text-sm">{get<string[]>(`${key}.features`).map((f) => <li>✓ {f}</li>)}</ul>
+              <a href="#contact" class:list={['btn btn-sm mt-1 h-auto min-h-9 whitespace-normal py-2', plan.featured ? 'btn-secondary' : 'btn-outline']}>{t(`${key}.cta`)}</a>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+
+    <details class="group mt-6 text-sm">
+      <summary class="inline-flex cursor-pointer list-none items-center gap-1 font-medium [&::-webkit-details-marker]:hidden">
+        {t('pricing.extras.title')}
+        <svg viewBox="0 0 24 24" class="size-4 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+      </summary>
+      <ul class="mt-3 max-w-3xl list-disc space-y-1.5 pl-5 opacity-80">
+        {extras.map((e) => <li>{e}</li>)}
+      </ul>
+    </details>
+
+    <p class="mt-3 text-sm opacity-70">{t('pricing.vat')}</p>
+  </div>
+</section>

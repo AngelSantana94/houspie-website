@@ -1,0 +1,89 @@
+---
+import Icon from './Icon.astro';
+import { useTranslations } from '../i18n';
+import type { Locale } from '../i18n/config';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
+
+const presence = [
+  { id: 'website', icon: 'layout-template', featured: true },
+  { id: 'domain', icon: 'globe' },
+  { id: 'seo', icon: 'search' },
+  { id: 'shop', icon: 'shopping-cart' },
+  { id: 'maintenance', icon: 'wrench' },
+];
+const advanced = [
+  { id: 'booking', icon: 'calendar-check' },
+  { id: 'automation', icon: 'sparkles' },
+  { id: 'software', icon: 'code-xml' },
+];
+---
+<section id="diensten" class="mx-auto max-w-6xl px-4 pb-16">
+  <h2 class="mb-4 font-mono text-sm tracking-wide opacity-70">{t('services.groups.presence')}</h2>
+  <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+    {presence.map((s) => (
+      <article class:list={['card border', s.featured ? 'border-secondary/40 bg-white md:col-span-2' : 'border-base-300 bg-white/60']}>
+        <div class="card-body">
+          <div class="flex items-center gap-3">
+            <Icon name={s.icon} />
+            <h3 class:list={['card-title', s.featured ? 'text-2xl' : 'text-xl']}>{t(`services.items.${s.id}.title`)}</h3>
+            {s.featured && <span class="badge badge-secondary">{t('services.featured')}</span>}
+          </div>
+          <p class="text-lg">{t(`services.items.${s.id}.text`)}</p>
+          {s.featured && (
+            <div class="card-actions mt-2">
+              <a class="btn btn-primary" href="#contact">{t('hero.ctaPrimary')}</a>
+            </div>
+          )}
+        </div>
+      </article>
+    ))}
+  </div>
+
+  <details class="group mt-10">
+    <summary class="mx-auto flex w-fit cursor-pointer list-none flex-col items-center gap-1 rounded-box px-6 py-3 font-medium transition hover:bg-base-200 [&::-webkit-details-marker]:hidden">
+      <span class="group-open:hidden">{t('services.groups.expand')}</span>
+      <span class="hidden group-open:inline">{t('services.groups.collapse')}</span>
+      <svg viewBox="0 0 24 24" class="size-8 text-secondary transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path class="chev" d="m7 4 5 4 5-4" />
+        <path class="chev" d="m7 10 5 4 5-4" />
+        <path class="chev" d="m7 16 5 4 5-4" />
+      </svg>
+    </summary>
+
+    <div class="panel mt-6 rounded-box bg-primary p-6 text-primary-content sm:p-8">
+      <h2 class="font-mono text-sm tracking-wide opacity-70">{t('services.groups.advanced')}</h2>
+      <p class="mt-2 max-w-xl text-lg opacity-85">{t('services.groups.advancedText')}</p>
+      <div class="mt-6 grid gap-6 md:grid-cols-3">
+        {advanced.map((s) => (
+          <article class="rounded-box border border-white/15 bg-white/5 p-6">
+            <div class="flex items-center gap-3">
+              <Icon name={s.icon} />
+              <h3 class="text-xl font-bold">{t(`services.items.${s.id}.title`)}</h3>
+            </div>
+            <p class="mt-3 text-lg opacity-85">{t(`services.items.${s.id}.text`)}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </details>
+</section>
+
+<style>
+  /* Las 3 flechas se encienden en cascada mientras está cerrado */
+  .chev { opacity: 0.25; animation: chev 1.6s ease-in-out infinite; }
+  .chev:nth-child(2) { animation-delay: 0.2s; }
+  .chev:nth-child(3) { animation-delay: 0.4s; }
+  @keyframes chev { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+  details[open] .chev { animation: none; opacity: 1; }
+
+  details[open] .panel { animation: panel-in 0.35s ease-out; }
+  @keyframes panel-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .chev { animation: none; opacity: 1; }
+    details[open] .panel { animation: none; }
+  }
+</style>
