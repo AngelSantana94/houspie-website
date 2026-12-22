@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Houspie | Websites & booking systems",
-    "description": "Fast custom websites, Shopify stores and booking calendars for holiday-rental owners in West Flanders. Ask for your free demo."
+    "title": "Website design in West Flanders | Houspie",
+    "description": "Houspie builds fast websites, online stores and booking systems for small businesses and rental owners in West Flanders. Fixed prices."
   },
   "a11y": {
     "mainNav": "Main menu",
@@ -281,6 +281,35 @@
     "privacy": "By submitting the form you agree that we use your data to reply to you, as described in our {link}.",
     "privacyLink": "privacy policy"
   },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "How much does a website cost in West Flanders?",
+        "a": "Our launch prices start at €995 for a website, €1,195 for an online store and €1,850 for a website with a database and booking system (+ €65 per month). Fixed prices, no surprises. The launch price applies to the first 5 customers."
+      },
+      {
+        "q": "What does the free demo involve?",
+        "a": "You tell us briefly what you need and we create a first example of your website, with no obligation. We only continue if you are happy with it."
+      },
+      {
+        "q": "Do you also work outside Ardooie?",
+        "a": "Yes. Houspie is based in Ardooie and works with clients across West Flanders, including Tielt, Roeselare, Izegem, Kortrijk and Bruges. We can meet in person or online."
+      },
+      {
+        "q": "Can I combine Airbnb and Booking.com reservations?",
+        "a": "Yes. The booking system brings Airbnb, Booking.com and your direct reservations together in one calendar, so you avoid double bookings."
+      },
+      {
+        "q": "Will my website be easy to find on Google?",
+        "a": "Every website is built on a technical SEO foundation: fast, mobile-friendly, with clear titles and descriptions and a sitemap. This gives Google a good start."
+      },
+      {
+        "q": "Can you also build an online store?",
+        "a": "Yes. We build custom Shopify stores with payment, shipping and everything that goes with them."
+      }
+    ]
+  },
   "footer": {
     "tagline": "Websites and booking systems from West Flanders.",
     "navTitle": "Navigation",
@@ -291,7 +320,8 @@
     "soon": "coming soon",
     "rights": "© {year} Houspie · West Flanders",
     "address": "Oostlaan, 8850 Ardooie, Belgium",
-    "cookieSettings": "Cookie settings"
+    "cookieSettings": "Cookie settings",
+    "area": "Websites and booking systems for Ardooie, Tielt, Roeselare, Izegem, Kortrijk, Bruges and all of West Flanders."
   },
   "whatsapp": {
     "label": "Message us on WhatsApp",

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Houspie | Webs y sistemas de reservas",
-    "description": "Webs rápidas a medida, tiendas Shopify y calendarios de reservas para propietarios de alquileres en Flandes Occidental. Pide tu demo gratis."
+    "title": "Diseño web en Flandes Occidental | Houspie",
+    "description": "Houspie crea webs rápidas, tiendas online y sistemas de reservas para pymes y propietarios de alquileres en Flandes Occidental. Precios fijos."
   },
   "a11y": {
     "mainNav": "Menú principal",
@@ -281,6 +281,35 @@
     "privacy": "Al enviar el formulario aceptas que usemos tus datos para responderte, según nuestra {link}.",
     "privacyLink": "política de privacidad"
   },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Cuánto cuesta una web en Flandes Occidental?",
+        "a": "Nuestros precios de lanzamiento empiezan en 995 € para una web, 1.195 € para una tienda online y 1.850 € para una web con base de datos y sistema de reservas (+ 65 € al mes). Precios fijos, sin sorpresas. El precio de lanzamiento es para los 5 primeros clientes."
+      },
+      {
+        "q": "¿En qué consiste la demo gratis?",
+        "a": "Nos cuentas brevemente lo que necesitas y creamos un primer ejemplo de tu web, sin compromiso. Solo seguimos adelante si estás conforme."
+      },
+      {
+        "q": "¿Trabajáis también fuera de Ardooie?",
+        "a": "Sí. Houspie tiene su sede en Ardooie y trabaja con clientes de toda Flandes Occidental, por ejemplo en Tielt, Roeselare, Izegem, Kortrijk y Brujas. Podemos reunirnos en persona o en línea."
+      },
+      {
+        "q": "¿Puedo unificar las reservas de Airbnb y Booking.com?",
+        "a": "Sí. El sistema de reservas reúne Airbnb, Booking.com y tus reservas directas en un solo calendario, para evitar reservas duplicadas."
+      },
+      {
+        "q": "¿Mi web se encontrará bien en Google?",
+        "a": "Cada web se construye con una base técnica de SEO: rápida, adaptada a móvil, con títulos y descripciones claros y sitemap. Así Google la entiende desde el primer día."
+      },
+      {
+        "q": "¿Podéis hacerme también una tienda online?",
+        "a": "Sí. Creamos tiendas Shopify a medida, con pago, envío y todo lo necesario."
+      }
+    ]
+  },
   "footer": {
     "tagline": "Webs y sistemas de reservas desde Flandes Occidental.",
     "navTitle": "Navegación",
@@ -291,7 +320,8 @@
     "soon": "próximamente",
     "rights": "© {year} Houspie · Flandes Occidental",
     "address": "Oostlaan, 8850 Ardooie, Bélgica",
-    "cookieSettings": "Configuración de cookies"
+    "cookieSettings": "Configuración de cookies",
+    "area": "Webs y sistemas de reservas para Ardooie, Tielt, Roeselare, Izegem, Kortrijk, Brujas y toda Flandes Occidental."
   },
   "whatsapp": {
     "label": "Escríbenos por WhatsApp",

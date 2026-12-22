@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://houspie.be/sitemap-index.xml

@@ -1,0 +1,23 @@
+===== nl.json =====
+SUSTITUYE el bloque "meta" por:
+
+AÑADE (bloque nuevo, por ejemplo tras "contact"):
+
+AÑADE dentro de "footer" esta línea:
+
+
+===== es.json =====
+SUSTITUYE el bloque "meta" por:
+
+AÑADE (bloque nuevo, por ejemplo tras "contact"):
+
+AÑADE dentro de "footer" esta línea:
+
+
+===== en.json =====
+SUSTITUYE el bloque "meta" por:
+
+AÑADE (bloque nuevo, por ejemplo tras "contact"):
+
+AÑADE dentro de "footer" esta línea:
+

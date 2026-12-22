@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Houspie | Websites & boekingssystemen",
-    "description": "Snelle websites op maat, Shopify-webshops en boekingskalenders voor verhuurders in West-Vlaanderen. Vraag je gratis demo."
+    "title": "Website laten maken in West-Vlaanderen | Houspie",
+    "description": "Houspie maakt snelle websites, webshops en boekingssystemen voor kmo's en verhuurders in West-Vlaanderen. Vaste prijzen. Vraag je gratis demo aan."
   },
   "a11y": {
     "mainNav": "Hoofdmenu",
@@ -281,6 +281,35 @@
     "privacy": "Door het formulier te verzenden ga je ermee akkoord dat we je gegevens gebruiken om je te antwoorden, volgens ons {link}.",
     "privacyLink": "privacybeleid"
   },
+  "faq": {
+    "title": "Veelgestelde vragen",
+    "items": [
+      {
+        "q": "Wat kost een website laten maken in West-Vlaanderen?",
+        "a": "Onze lanceerprijzen starten bij € 995 voor een website, € 1.195 voor een webshop en € 1.850 voor een website met databank en boekingssysteem (+ € 65 per maand). Vaste prijzen, geen verrassingen. Voor de eerste 5 klanten geldt de lanceerprijs."
+      },
+      {
+        "q": "Wat houdt de gratis demo in?",
+        "a": "Je vertelt kort wat je nodig hebt en wij maken een eerste voorbeeld van je website, zonder verplichting. Pas als je tevreden bent, gaan we verder."
+      },
+      {
+        "q": "Werken jullie ook buiten Ardooie?",
+        "a": "Ja. Houspie is gevestigd in Ardooie en werkt voor klanten in heel West-Vlaanderen, onder meer in Tielt, Roeselare, Izegem, Kortrijk en Brugge. Vergaderen kan ter plaatse of online."
+      },
+      {
+        "q": "Kan ik boekingen van Airbnb en Booking.com samenbrengen?",
+        "a": "Ja. Het boekingssysteem brengt Airbnb, Booking.com en je eigen reservaties samen in één kalender, zodat je geen dubbele boekingen krijgt."
+      },
+      {
+        "q": "Is mijn website goed vindbaar op Google?",
+        "a": "Elke website wordt gebouwd met een technische SEO-basis: snel, mobielvriendelijk, met duidelijke titels en beschrijvingen en een sitemap. Zo geef je Google een goede start."
+      },
+      {
+        "q": "Kan ik ook een webshop laten maken?",
+        "a": "Ja. We bouwen Shopify-webshops op maat, met betaling, verzending en alles wat erbij komt kijken."
+      }
+    ]
+  },
   "footer": {
     "tagline": "Websites en boekingssystemen uit West-Vlaanderen.",
     "navTitle": "Navigatie",
@@ -291,7 +320,8 @@
     "soon": "binnenkort",
     "rights": "© {year} Houspie · West-Vlaanderen",
     "address": "Oostlaan, 8850 Ardooie, België",
-    "cookieSettings": "Cookie-instellingen"
+    "cookieSettings": "Cookie-instellingen",
+    "area": "Websites en boekingssystemen voor Ardooie, Tielt, Roeselare, Izegem, Kortrijk, Brugge en heel West-Vlaanderen."
   },
   "whatsapp": {
     "label": "Stuur ons een bericht via WhatsApp",
