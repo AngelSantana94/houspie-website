@@ -5,7 +5,7 @@ import type { LegalDoc } from './legal-types';
 export const company = {
   name: 'Houspie',
   enterprise: '0778.417.872',
-  address: 'Bruggestraat 6/0.02, 8750 Zwevezele (Wingene), België',
+  address: 'Bruggestraat, 8750 Zwevezele (Wingene), België',
   email: 'Houspie@outlook.com',
   website: 'https://houspie.be',
   // Pendiente de confirmar: si se rellenan, aparecen en las Condiciones generales.
