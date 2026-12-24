@@ -2,6 +2,7 @@
 import '@fontsource-variable/inter';
 import '@fontsource/ibm-plex-mono/400.css';
 import '../styles/global.css';
+import '../styles/reveal.css';
 import CookieBanner from '../components/CookieBanner.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
 import { locales, defaultLocale, localeMeta, localePath, type Locale } from '../i18n/config';
@@ -47,6 +48,7 @@ const image = `${site}/og-image.png`;
     {locales.map((l) => <link rel="alternate" hreflang={localeMeta[l].lang} href={abs(l)} />)}
     <link rel="alternate" hreflang="x-default" href={abs(defaultLocale)} />
     <link rel="icon" type="image/png" href="/brand/favicon.png" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <link rel="sitemap" href="/sitemap-index.xml" />
     {isHome && <script type="application/ld+json" set:html={JSON.stringify(businessJsonLd(description, localeMeta[locale].lang))} />}
   </head>
@@ -54,5 +56,37 @@ const image = `${site}/og-image.png`;
     <slot />
     <WhatsAppButton locale={locale} />
     <CookieBanner locale={locale} />
+    <script>
+      // Aparición al hacer scroll: cada bloque de las secciones (menos la primera, el hero)
+      // y cada tarjeta de las listas y cuadrículas, con un pequeño escalonado.
+      const items: HTMLElement[] = [];
+      document.querySelectorAll<HTMLElement>('main > section:not(:first-child)').forEach((section) => {
+        Array.from(section.children).forEach((child) => {
+          if (!(child instanceof HTMLElement)) return;
+          if (child.matches('ul, ol, .grid')) {
+            Array.from(child.children).forEach((card, i) => {
+              if (!(card instanceof HTMLElement)) return;
+              card.style.setProperty('--reveal-delay', `${Math.min(i, 5) * 90}ms`);
+              items.push(card);
+            });
+          } else {
+            items.push(child);
+          }
+        });
+      });
+      if (!('IntersectionObserver' in window)) {
+        items.forEach((el) => el.classList.add('is-visible'));
+      } else {
+        const io = new IntersectionObserver(
+          (entries) => entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }),
+          { threshold: 0.1, rootMargin: '0px 0px -6% 0px' },
+        );
+        items.forEach((el) => { el.setAttribute('data-reveal', ''); io.observe(el); });
+      }
+    </script>
   </body>
 </html>
